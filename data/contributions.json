@@ -1,6 +1,6 @@
 {
   "username": "dreammehedi",
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-03",
   "days": [
     {
       "date": "2025-11-30",
@@ -1799,8 +1799,8 @@
     },
     {
       "date": "2026-11-24",
-      "level": 1,
-      "count": 2
+      "level": 3,
+      "count": 8
     },
     {
       "date": "2026-11-25",
@@ -1841,10 +1841,15 @@
       "date": "2026-12-02",
       "level": 1,
       "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "level": 1,
+      "count": 2
     }
   ],
-  "total": 852,
-  "current_streak": 1,
+  "total": 860,
+  "current_streak": 2,
   "longest_streak": 87,
   "best_day": {
     "date": "2026-06-09",
